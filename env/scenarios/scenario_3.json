@@ -1,0 +1,9 @@
+{
+  "id": "S-003",
+  "title": "Force Majeure — Pandemic-Disrupted Catering Contract",
+  "facts": "FeastCraft Events Pvt Ltd (the catering company) entered a ₹18 lakh contract with TechCon India to provide full catering services for a 1,200-delegate conference scheduled for April 2020. The Government of India declared a national lockdown on 24 March 2020, prohibiting all public gatherings. FeastCraft invoked the force majeure clause in the contract and refused to attend the event. TechCon India claims it suffered ₹12 lakh in losses from non-refundable venue and logistics deposits and demands damages.",
+  "prosecution_goal": "Demonstrate that TechCon India suffered quantifiable losses as a direct result of FeastCraft's failure to perform, that the force majeure clause was not triggered because TechCon had offered a digital hybrid format, and that FeastCraft failed to mitigate by exploring alternative delivery arrangements.",
+  "defence_goal": "Establish that the government-mandated lockdown constitutes a qualifying force majeure event that was unforeseeable, beyond FeastCraft's control, and that it discharged the company's contractual obligations for the duration of the event, and that any penalty clause would be grossly disproportionate.",
+  "relevant_rules": ["R-06", "R-09", "R-16", "R-17"],
+  "seed_claim_ids": ["C1", "C2", "C3", "C4", "C5"]
+}

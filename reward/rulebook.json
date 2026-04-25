@@ -1,0 +1,22 @@
+{
+  "R-01": "A valid contract requires the mutual and genuine consent of all parties involved, freely given without any form of pressure, deception, or undue influence.",
+  "R-02": "Consent obtained through coercion, undue influence, misrepresentation, or fraud renders the contract voidable at the option of the aggrieved party.",
+  "R-03": "A party that breaches a contract is liable to compensate the non-breaching party for all direct damages that are a natural and foreseeable consequence of the breach.",
+  "R-04": "A contract is enforceable only if supported by lawful consideration; an agreement made without consideration is void unless it falls within a recognised exception.",
+  "R-05": "Where a party has been induced to enter a contract by fraudulent misrepresentation, the injured party is entitled to rescission of the contract and restitution of any consideration passed.",
+  "R-06": "Force majeure clauses suspend the contractual obligations of an affected party during unforeseeable events beyond its reasonable control, provided timely notice is given to the other party.",
+  "R-07": "Contracts entered into by a minor (a person under the age of 18) are voidable at the minor's option upon attaining majority, or by the minor's lawful guardian during minority.",
+  "R-08": "Oral contracts are legally enforceable provided that the existence and terms of the agreement can be established by credible evidence of the parties' mutual assent.",
+  "R-09": "An injured party has a duty to take all reasonable and practicable steps to mitigate the loss suffered as a result of the other party's breach, and may not recover damages that could have been avoided.",
+  "R-10": "Documentary evidence, including signed writings, invoices, and electronic records, carries greater evidentiary weight than uncorroborated oral testimony in establishing contractual terms.",
+  "R-11": "Liability in tort requires proof of four elements: (1) a duty of care owed to the claimant, (2) breach of that duty, (3) causation linking the breach to the harm, and (4) actual damage suffered.",
+  "R-12": "Jurisdiction over a contractual dispute is ordinarily determined by the place where the contract was formed, unless the parties have agreed on an exclusive jurisdiction clause.",
+  "R-13": "Every party to a legal proceeding retains the right to appeal an adverse decision to a competent higher forum within the prescribed time limit.",
+  "R-14": "All claims must be filed within the applicable statutory limitation period; claims presented after expiry of that period are time-barred and may be dismissed.",
+  "R-15": "Indemnification clauses are enforceable between sophisticated commercial parties provided the clause is clearly and unambiguously worded and not contrary to public policy.",
+  "R-16": "All parties to a contract are bound by an implied duty of good faith and fair dealing throughout the performance and enforcement of their contractual obligations.",
+  "R-17": "Penalty clauses that impose obligations grossly disproportionate to the legitimate interest of the innocent party are unenforceable; only genuine pre-estimates of loss are permissible.",
+  "R-18": "A party's rights under a contract may be assigned to a third party unless the contract expressly prohibits assignment or the assignment would materially alter the other party's obligations.",
+  "R-19": "Novation extinguishes the original contract in its entirety and substitutes it with a new contract, requiring the consent of all original and incoming parties.",
+  "R-20": "Liquidated damages clauses specifying a fixed sum payable upon breach are enforceable if, at the time of contracting, the sum represented a genuine pre-estimate of the loss likely to flow from the breach."
+}

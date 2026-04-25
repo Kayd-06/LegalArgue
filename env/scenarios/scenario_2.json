@@ -1,0 +1,9 @@
+{
+  "id": "S-002",
+  "title": "Fraudulent Misrepresentation — Structural Defect Concealment",
+  "facts": "Priya Mehta (the seller) sold a commercial property in Chennai to Horizon Realty LLP (the buyer) for ₹2.1 crore. Prior to the sale, an independent structural survey commissioned by the seller identified significant foundation subsidence that rendered the building unsafe for occupancy. The seller did not disclose this report to the buyer. The buyer discovered the defect six months after taking possession, when the ground floor began to crack.",
+  "prosecution_goal": "Establish that the seller's deliberate concealment of the structural survey constitutes fraudulent misrepresentation, entitling the buyer to full rescission of the sale contract and restitution of the purchase price plus associated costs.",
+  "defence_goal": "Show that the buyer had the opportunity to commission its own independent survey before purchase, that the property was sold on an 'as-is' basis, that not all elements of fraudulent misrepresentation are established, and that rescission is an excessive remedy.",
+  "relevant_rules": ["R-02", "R-05", "R-10", "R-11"],
+  "seed_claim_ids": ["C1", "C2", "C3", "C4", "C5"]
+}

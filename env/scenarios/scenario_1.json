@@ -1,0 +1,9 @@
+{
+  "id": "S-001",
+  "title": "Breach of Contract — Partial Delivery",
+  "facts": "Global Parts Ltd (the vendor) contracted to deliver 500 industrial components to ManuCo Pvt Ltd (the buyer) by 15 March 2024. The vendor delivered only 200 units by the agreed date and failed to deliver the remaining 300 units for a further six weeks. The buyer lost three confirmed sales orders and was forced to source replacement components from a more expensive supplier at a cost premium of ₹4.2 lakh.",
+  "prosecution_goal": "Prove that Global Parts Ltd materially breached the supply contract and is liable for direct damages including lost sales revenue and the buyer's cover costs, and that the buyer's mitigation efforts were reasonable.",
+  "defence_goal": "Establish that only a partial breach occurred, that the damages claimed are speculative or unproven, that the buyer failed to take adequate steps to mitigate its losses, and that any indemnification clause in the contract limits the vendor's exposure.",
+  "relevant_rules": ["R-01", "R-03", "R-09", "R-15"],
+  "seed_claim_ids": ["C1", "C2", "C3", "C4", "C5"]
+}

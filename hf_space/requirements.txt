@@ -1,0 +1,38 @@
+# LegalArgue RL — Python dependencies
+# Install with: pip install -r hf_space/requirements.txt
+
+# ── Core web framework ─────────────────────────────────────────────
+fastapi>=0.110.0
+uvicorn[standard]>=0.29.0
+pydantic>=2.0.0
+
+# ── OpenEnv protocol ───────────────────────────────────────────────
+openenv>=0.1.0
+
+# ── Training & RL ─────────────────────────────────────────────────
+trl>=0.8.6
+transformers>=4.40.0
+accelerate>=0.29.0
+bitsandbytes>=0.43.0
+datasets>=2.19.0
+peft>=0.10.0
+
+# ── Unsloth (quantised fine-tuning) ───────────────────────────────
+# Install unsloth separately with the Colab-specific command:
+# pip install "unsloth[colab-new] @ git+https://github.com/unslothai/unsloth.git"
+# Listed here for reference:
+unsloth>=2024.4
+
+# ── PyTorch (T4 / CUDA 11.8) ──────────────────────────────────────
+# On Colab, torch is pre-installed. If installing manually:
+torch>=2.1.0
+
+# ── Evaluation & plotting ──────────────────────────────────────────
+matplotlib>=3.8.0
+tabulate>=0.9.0
+
+# ── Experiment tracking (optional) ────────────────────────────────
+wandb>=0.17.0
+
+# ── Utilities ─────────────────────────────────────────────────────
+numpy>=1.26.0
