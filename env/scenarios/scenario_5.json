@@ -1,0 +1,9 @@
+{
+  "id": "S-005",
+  "title": "Oral Contract Validity — Freelance Consulting Dispute",
+  "facts": "Ritu Sharma, a freelance management consultant, provided eight months of strategy consulting services to NovaBuild Infrastructure Ltd under an oral agreement reached during a board meeting in Mumbai. The agreed fee was ₹8 lakh for the full engagement. Ritu has email chains acknowledging the scope of work and monthly progress reports acknowledged by NovaBuild's CEO. Upon delivery of the final report, NovaBuild refused to pay, claiming no enforceable contract exists because nothing was put in writing.",
+  "prosecution_goal": "Prove that a binding oral contract was validly formed, that the email correspondence and acknowledged progress reports constitute sufficient evidence of the agreement's terms, that NovaBuild's refusal to pay is a clear breach, and that ₹8 lakh plus interest is owed.",
+  "defence_goal": "Establish that the absence of a signed written agreement renders the arrangement unenforceable, that the email chain is ambiguous and does not evidence agreed consideration or definite terms, that the proper jurisdiction for any claim lies outside Mumbai, and that any limitation period may have started to run.",
+  "relevant_rules": ["R-08", "R-10", "R-03", "R-12"],
+  "seed_claim_ids": ["C1", "C2", "C3", "C4", "C5"]
+}

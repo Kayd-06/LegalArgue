@@ -1,0 +1,9 @@
+{
+  "id": "S-004",
+  "title": "Minor's Agreement — Software Licensing Enforcement",
+  "facts": "Aditya Kumar, aged 17, signed a 2-year software licensing agreement with CodeStack Solutions Ltd for exclusive use of their enterprise project-management platform, at a monthly subscription of ₹45,000. Aditya signed on behalf of his sole-proprietor startup, Kode Labs, without parental or guardian consent. CodeStack Solutions seeks to enforce the full 24-month payment term after Aditya, upon turning 18, disaffirmed the agreement and ceased payments after 6 months.",
+  "prosecution_goal": "Enforce the 2-year licensing agreement against Kode Labs on the basis that the agreement was a business contract, that the minor received and used the consideration, and that the contract should be treated as one for necessaries or alternatively that the minor is now an adult and has ratified the contract by continued use after majority.",
+  "defence_goal": "Establish that the contract is voidable at the minor's option under applicable law, that Aditya disaffirmed promptly upon turning 18, that the licence is not for necessaries, and that the absence of parental consent renders the agreement unenforceable without any liability for payments already withheld.",
+  "relevant_rules": ["R-01", "R-07", "R-04", "R-19"],
+  "seed_claim_ids": ["C1", "C2", "C3", "C4", "C5"]
+}
