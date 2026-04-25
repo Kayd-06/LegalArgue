@@ -103,6 +103,6 @@ legalargue-rl/
 
 | Name              | Role                  |
 |-------------------|-----------------------|
-| Aneek Sharma      | RL Engineer           |
-| Rohan Mehta       | Backend Engineer      |
-| Priya Nair        | Frontend/Demo Engineer|
+| Aneek Das     | RL Engineer           |
+| Priyanshu Dwivedi      | Backend Engineer      |
+| Kunal Dadlani      | Frontend/Demo Engineer|
